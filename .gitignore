@@ -163,13 +163,3 @@ cython_debug/
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
-
-# Large local datasets and project archive
-/cis-projekt-2024.zip
-/signal_observations/observations_all_datastreams.json.gz
-/tldhamburg/control/data/hamburg.gml
-/tldhamburg/control/data/shHamburg.gml
-/tldhamburg/control/data/shHamburgCopy.gml
-/Control/data/hamburg.gml
-/Control/data/shHamburg.gml
-/data/hamburg.gml
